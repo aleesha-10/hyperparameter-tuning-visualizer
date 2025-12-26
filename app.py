@@ -30,7 +30,6 @@ max_depth = st.sidebar.slider("Select Tree Depth", 1, 20, 3)
 min_samples_split = st.sidebar.slider("Min Samples Split", 2, 20, 2)
 min_samples_leaf = st.sidebar.slider("Min Samples Leaf", 1, 10, 1)
 criterion = st.sidebar.selectbox("Criterion", ["gini", "entropy"])
-
 run_grid = st.sidebar.checkbox("Run GridSearch", value=True)
 run_random = st.sidebar.checkbox("Run RandomizedSearch", value=False)
 # -----------------------------
